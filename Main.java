@@ -8,15 +8,6 @@ public class Main {
     ProductoService servicio = new ProductoService();
     int opcion = -1;
 
-
-        //Para poder tener datos de prueba. Cargar algunos productos hardcodeados
-        servicio.agregar("Producto1", 22, 2);
-        servicio.agregar("Producto2", 44, 4);
-        servicio.agregar("Producto3", 66, 6);
-        servicio.agregar("Producto4", 88, 8);
-
-
-
     System.out.println("=== Gestión de Productos ===");
 
     while (opcion != 0) {
